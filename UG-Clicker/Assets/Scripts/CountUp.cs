@@ -1,21 +1,30 @@
 using UnityEngine;
 using UnityEngine.EventSystems;
+using TMPro;
 
-public class CountUp : MonoBehaviour
+public class CountUp : MonoBehaviour, IPointerClickHandler
 {
-    private int count = 0;
+    public int count = 0;
+    public int pointsPerClick = 10;
+    public int upgradeCost = 20;
+    public TMP_Text countText;
 
-    private void CountClick()
+    void Update()
     {
-        if (Input.GetMouseButtonDown(0) && EventSystem.current.IsPointerOverGameObject())
-        {
-            count += 10;
-            Debug.Log(count);
-        }
+        countText.text = count.ToString();
     }
 
-    private void Update()
+    public void OnPointerClick(PointerEventData eventData)
     {
-        CountClick();
+        count += pointsPerClick;
+    }
+
+    public void BuyDoubleUpgrade()
+    {
+        if (count >= upgradeCost)
+        {
+            count -= upgradeCost;
+            pointsPerClick *= 2;
+        }
     }
 }
