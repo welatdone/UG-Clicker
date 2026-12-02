@@ -127,10 +127,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2039835906}
     m_Modifications:
-    - target: {fileID: 5540169843714584288, guid: 1c522c9e069249a759474e6b1be049e2, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: 3698230217213654414, guid: 4da59f81dd755948d864d00296b1f2d6, type: 3}
     - target: {fileID: 1380061108719263150, guid: 1c522c9e069249a759474e6b1be049e2, type: 3}
       propertyPath: cost
       value: 250
@@ -223,22 +219,15 @@ PrefabInstance:
       propertyPath: m_Name
       value: Verity Blase
       objectReference: {fileID: 0}
+    - target: {fileID: 5540169843714584288, guid: 1c522c9e069249a759474e6b1be049e2, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 3698230217213654414, guid: 4da59f81dd755948d864d00296b1f2d6, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 1c522c9e069249a759474e6b1be049e2, type: 3}
---- !u!114 &71130608 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 1380061108719263150, guid: 1c522c9e069249a759474e6b1be049e2, type: 3}
-  m_PrefabInstance: {fileID: 71130607}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: c9d071058e5be9b448c7ea63f3a97c99, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Manage_Building
 --- !u!224 &71130609 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 3370874027641781073, guid: 1c522c9e069249a759474e6b1be049e2, type: 3}
@@ -570,6 +559,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 028006fbb8dcecf8a95eb59c18f18713, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CountUp
+  count: 0
   pointsPerClick: 10
   upgradeCost: 20
   countText: {fileID: 816977334}
@@ -837,10 +827,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2039835906}
     m_Modifications:
-    - target: {fileID: 5540169843714584288, guid: 1c522c9e069249a759474e6b1be049e2, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: 6810928275616199152, guid: 2e3c2dfba7047d193a544abdda9f54ec, type: 3}
     - target: {fileID: 1380061108719263150, guid: 1c522c9e069249a759474e6b1be049e2, type: 3}
       propertyPath: cost
       value: 1000
@@ -933,6 +919,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Verity Demon
       objectReference: {fileID: 0}
+    - target: {fileID: 5540169843714584288, guid: 1c522c9e069249a759474e6b1be049e2, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 6810928275616199152, guid: 2e3c2dfba7047d193a544abdda9f54ec, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1021,11 +1011,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4396104016362311232, guid: 3fdc23d40701ee766a153cd4f5a74ab7, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: -800
+      value: -790
       objectReference: {fileID: 0}
     - target: {fileID: 4396104016362311232, guid: 3fdc23d40701ee766a153cd4f5a74ab7, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -200
+      value: -212
       objectReference: {fileID: 0}
     - target: {fileID: 4396104016362311232, guid: 3fdc23d40701ee766a153cd4f5a74ab7, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
